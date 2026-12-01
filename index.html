@@ -229,9 +229,49 @@
                     </div>
                     <div>
                         <h2>Boxplot</h2>
-                        <p>\(Q1 = \dfrac{0.5n + 1}{2}\)</p>
-                        <p>\(Q2 = \dfrac{n + 1}{2}\)</p>
-                        <p>\(Q3 = \dfrac{1.5n + 1}{2}\)</p>
+
+                        <p>Ein Boxplot hat keine Saeulen mehr, sondern hat eine Box die übersichtlich zeigen soll, <br>
+                            wo die Daten verteilt sind und wo die mittleren 50% aller Werte liegen. </p>
+                        <p>Dazu gibt es auch noch Ausreisser, die aussagen, dass es Werte in einem Bestimmten Datensatz
+                            gibt, <br>
+                            die deutlich zu weit weg liegen im Gegensatz zum Rest.</p>
+                        <p>Es zeigt mit vier Abteilen im Boxplot, jeweils 25% der Daten. <br>
+                            Dabei ist der zweite und dritter Abteil mit einer Box dargestellt, wobei es diese mit dem
+                            Median unterteilt. <br>
+                            Der erste und vierte Abteil werden nur mit einer gestrichelten Linie bis zum unteren bzw.
+                            oberen Fühler dargestellt.
+                            Die Ausreisser sind ausserhalb dieser Abteilen und werden dann als Kreise dargestellt. </p>
+                        <p>Ein Abteil ist sogennantes Quartil. Diese werden mit bestimmen Positionen in den Daten
+                            bestimmt.</p>
+                        <p>Dabei ist \(n\) wieder der Umfang.</p>
+
+                        <p>\(P_1 = \dfrac{0.5n + 1}{2}\) <br>
+                            Das ergibt die Position und an dieser Stelle ist \(Q_1\). Alle Werte unter \(Q_1\) gehören
+                            zum unteren Quartil.
+                            <br>
+                            Sollte \(P_1\) mit .25 oder 0.75 enden, muss man diesen um 0.25 abrunden.
+                        </p>
+
+                        <p>\(P_2 = \dfrac{n + 1}{2}\) <br>
+                            Das ergibt die Position des Medians bzw. den Wert für \(Q_2\) und alle Werte über \(Q_1\)
+                            bis zum Median bilden die erste Hälfte des Boxes.
+                        </p>
+                        <p>\(P_3 = \dfrac{1.5n + 1}{2}\) <br>
+                            Das ergibt die Position wann das obere Quartil anfaengt. D.h. vom Median bis zu dieser
+                            Position bildet die zweite Hälft des Boxes.
+                            <br>
+                            Sollte dieser Werte mit .25 oder 0.75 enden, muss man diesen um 0.25 aufrunden.
+                        <p>Das Vierte Quartil beinhaltet alle Werte die nach \(Q3\) vorkommen. </p>
+
+                        <p>Um herauszufinden ob ein Wert ein Ausreisser ist braucht man den Quartilsabstand <br>
+                            bzw. wie Lange die Box ist: <br>
+                            \(D_Q = Q_3 - Q_1\)</p>
+                        <p> Und als Ausreisser gilt es dann, wenn der Wert unter bzw. über folgenden Werten ist: <br>
+                            \(AS_u = Q_1 - 1,5D_Q\) <br>
+                            \(AS_o = Q_3 + 1,5D_Q\)
+                        </p>
+
+                        </p>
                     </div>
                     <div>
                         <h2>Kennzahlen</h2>
